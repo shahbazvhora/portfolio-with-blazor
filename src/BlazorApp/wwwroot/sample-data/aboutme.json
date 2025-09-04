@@ -1,12 +1,33 @@
 {
-  "description": "I'm a UI/UX student studying at Barnett Technical University. I enjoy creating unique and simplistic user interfaces in creative ways.",
+  "description": "Full Stack Developer with 8+ years of experience in .NET Core, React/Next.js, and modern cloud-native tools. Passionate about building scalable systems, intuitive UIs, and exploring AI-driven solutions.",
   "skills": [
-    "Web design",
-    "User experience",
-    "Inclusive design",
-    "Focus group testing",
-    "Mobile user interfaces",
-    "Graphic design"
+    "C# / .NET Core",
+    "ASP.NET Web API & API Gateway",
+    "Entity Framework Core & LINQ",
+    "JavaScript / TypeScript",
+    "React.js / Next.js",
+    "SQL / MySQL & Redis",
+    "Microservices & APIs",
+    "Docker & Kubernetes",
+    "CI/CD (Pipelines, GitHub Actions, Jenkins, AWS CodePipeline, Azure DevOps)",
+    "Observability (Serilog, Grafana, Loki, Tempo)",
+    "Cloud Platforms (AWS, Azure, GCP - learning path)",
+    "Go & Python (learning path)",
+    "AI, LLMs & Prompt Engineering"
   ],
-  "detailOrQuote": "I am passionate about solving problems in new creative ways to drive innovation. By leveraging my UI/UX experience I continually look for new and better ways to make tech accessible by all."
+  "projects": [
+    {
+      "title": "CrossDesk360",
+      "description": "Enterprise SaaS platform with React frontend and .NET Core backend. Focused on performance optimization, observability, and cloud readiness.",
+      "techStack": [".NET 8", "React.js", "Redis", "MySQL", "Grafana"],
+      "link": "https://crossdesk360.com"
+    },
+    {
+      "title": "Currency API Aggregator",
+      "description": "Library integrating 3 currency APIs with Redis caching, automatic failover, and hourly background jobs.",
+      "techStack": [".NET 9", "Redis", "MySQL", "Background Jobs"],
+      "link": "https://github.com/yourgithub"
+    }
+  ],
+  "detailOrQuote": "I believe technology should balance performance, maintainability, and user experience. My mission is to build solutions that solve today’s problems and scale for tomorrow."
 }

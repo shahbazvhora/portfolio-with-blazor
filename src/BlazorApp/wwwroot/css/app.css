@@ -156,7 +156,7 @@ a:hover {
 .container {
   margin: 20px auto;
   display: grid;
-  grid-template-columns: 330px 300px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   grid-gap: 20px;
 }
 
@@ -170,6 +170,14 @@ a:hover {
 }
 
 .container .box {
+  background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
   border-radius: 10px;
   padding: 24px 16px;
   display: flex;
@@ -235,3 +243,7 @@ img.social-icon {
     .loading-progress-text:after {
         content: var(--blazor-load-percentage-text, "Loading");
     }
+
+
+/*# sourceMappingURL=app.css.map */
+
